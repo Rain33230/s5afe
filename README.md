@@ -25,6 +25,18 @@
 
 > 仅适用于 V2.90。固件升级后硬编码地址可能失效。
 
+## 前置要求
+
+这个插件不是原厂独立插件，必须运行在 **Luminol** 环境中：
+
+- Panasonic Lumix DC-S5 / DC-S5D
+- MC801 V2.90 固件
+- **Luminol S5P3 / ABI v3 插件运行时**
+- Luminol 的 `MODS\LIST.TXT` 插件加载机制
+- SD 卡上的 `MODS\s5afe.s5p`
+
+如果相机没有安装 Luminol，或当前环境不支持 S5P3 / ABI v3，插件不会加载，也没有刷机或固件写入能力。
+
 ## 功能
 
 菜单：`设置 → 其他 → Luminol → 原版对焦增强`
