@@ -1,0 +1,21 @@
+# Local S5 assets / builds
+S5POSE/
+S5POS2/
+POSES/
+REFS/
+S5_AF/
+S5_AF_BS/
+S5_AF_V4/
+*.zip
+*.exe
+*.bin
+*.BIN
+*.S5R
+*.S5V
+*.UF2
+
+# Local tooling
+__pycache__/
+*.pyc
+build/
+.vs/

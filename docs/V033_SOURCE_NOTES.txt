@@ -1,0 +1,20 @@
+S5AFE 原版对焦增强 · v0.3.3 移植源码
+=====================================
+
+这是从 all-in-one 的 p_af.c 裁剪出来、移植到 Luminol S5P3 / ABI v3 的原版对焦增强插件源码。
+
+文件：
+  s5afe.c
+  s5afe_inc/p_af_impl.inc
+  af_shim.h
+
+V-Log 相关修复：
+  - 检测 V-Log/V-Log L：s5afe_inc/p_af_impl.inc:248 af_vlog_active()
+  - AF-C 自动防拉风箱/DFD 复活在 V-Log 下不生效
+  - AF-C 快速对焦的 S2 单向加速在 V-Log 下不生效
+  - AF-C 快速对焦/均衡的 S3 马达提速在 V-Log 下不生效
+  - AF-C 快速对焦/均衡在 V-Log 下增加 S4 高清晰度退出抑制
+  - AF-S 低反差确认每次对焦最多多验证一帧
+
+构建产物：s5afe.s5p，14,776 B
+SHA-256：fce6d6df311f79c2d60dbbc271e17a71c3fa7a1f2fcfd5f9ae4680d6943c5bf7

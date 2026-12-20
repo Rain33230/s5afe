@@ -1,0 +1,28 @@
+S5AFE 原版对焦增强 v0.3.3
+================================
+
+整理、移植与 V-Log 修复：
+  Ericlin
+  nashlin0306@gmail.com
+
+上游逻辑来源：
+  Lucas-Qh-Lai / Lumix S5 All-in-One Community Contributors
+  lumix-s5-all-in-one / plugins/p_af.c
+  MIT License
+
+本包适配：
+  Luminol S5P3 / ABI v3
+  Panasonic Lumix DC-S5 / DC-S5D, MC801 V2.90
+
+说明：
+  本包只包含原版对焦增强（AF-C / AF-S 调校），
+  不包含 AI 多目标模型、不加载 S5_AF 模型、不含姿势引导素材。
+
+  本包内 src/ 为完整可编译源码：
+    src/s5afe.c
+    src/af_shim.h
+    src/s5afe_inc/p_af_impl.inc
+
+许可：
+  MIT License
+  上游版权与许可全文见 LICENSE_MIT.txt。
