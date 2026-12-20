@@ -25,4 +25,4 @@ The MIT license text is reproduced in `LICENSE_MIT.txt`.
 - Luminol S5P3 port and V-Log tuning: Ericlin
 - Contact: nashlin0306@gmail.com
 
-This repository does not include Panasonic firmware images, Panasonic AI model binaries, official camera assets, or pose/reference image packs.
+This repository does not include Panasonic firmware images, Panasonic AI model binaries, or official camera assets.

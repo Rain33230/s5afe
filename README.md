@@ -85,7 +85,6 @@ s5afe.s5p
 
 - 不包含 AI 主体识别模型
 - 不包含 `S5_AF/*.BIN`
-- 不包含姿势引导素材
 - 不包含固件、NAND/EEPROM 修改
 - 不包含 `s5aff` / `s5afp` / AI 多目标功能
 
